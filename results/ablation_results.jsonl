@@ -1,0 +1,10 @@
+{"variant": "text_only", "seed": 0, "val_mae": 2.034754753112793, "best_epoch": 2, "test_mae": 2.0435329774920814, "val_curve": [2.0691, 2.0348], "test_curve": [2.0699, 2.0435], "minutes": 18.5}
+{"variant": "text_meta", "seed": 0, "val_mae": 1.9119739532470703, "best_epoch": 2, "test_mae": 1.9196138882640812, "val_curve": [2.0254, 1.912], "test_curve": [1.9877, 1.9196], "minutes": 18.5}
+{"variant": "text_only", "seed": 1, "val_mae": 2.005894660949707, "best_epoch": 2, "test_mae": 2.021144789392925, "val_curve": [2.0239, 2.0059], "test_curve": [2.0552, 2.0211], "minutes": 18.5}
+{"variant": "text_meta", "seed": 1, "val_mae": 1.8956793546676636, "best_epoch": 2, "test_mae": 1.928251214261505, "val_curve": [2.0765, 1.8957], "test_curve": [2.1245, 1.9283], "minutes": 18.5}
+{"variant": "text_only", "seed": 2, "val_mae": 2.0179576873779297, "best_epoch": 1, "test_mae": 1.9667232524583482, "val_curve": [2.018, 2.0449], "test_curve": [1.9667, 2.0377], "minutes": 18.6}
+{"variant": "text_meta", "seed": 2, "val_mae": 1.8565988540649414, "best_epoch": 1, "test_mae": 1.8296315138647585, "val_curve": [1.8566, 1.9201], "test_curve": [1.8296, 1.9318], "minutes": 18.5}
+{"variant": "text_only", "seed": 3, "val_mae": 2.0194921493530273, "best_epoch": 2, "test_mae": 2.0128208444559426, "val_curve": [2.0491, 2.0195], "test_curve": [1.9976, 2.0128], "minutes": 18.5}
+{"variant": "text_meta", "seed": 3, "val_mae": 1.8719749450683594, "best_epoch": 2, "test_mae": 1.8761424566682725, "val_curve": [1.9013, 1.872], "test_curve": [1.8915, 1.8761], "minutes": 18.5}
+{"variant": "text_only", "seed": 4, "val_mae": 2.011751651763916, "best_epoch": 2, "test_mae": 2.0148399949338955, "val_curve": [2.1017, 2.0118], "test_curve": [2.1184, 2.0148], "minutes": 18.5}
+{"variant": "text_meta", "seed": 4, "val_mae": 1.8784135580062866, "best_epoch": 2, "test_mae": 1.9165390335665, "val_curve": [1.8988, 1.8784], "test_curve": [1.8827, 1.9165], "minutes": 18.5}
